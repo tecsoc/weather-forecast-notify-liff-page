@@ -32,7 +32,8 @@
   },
   "pnpm": {
     "overrides": {
-      "next@15.5.28>postcss": "8.5.23"
+      "next>postcss": "8.5.23",
+      "minimatch@10": "11.0.23"
     }
   },
   "browserslist": [
